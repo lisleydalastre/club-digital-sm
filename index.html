@@ -4,113 +4,128 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LISTORE - Kit Digital de 1000 Plantillas para Salones de Belleza</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,Helvetica,sans-serif;color:#222;background:#fff}
-.hero{background:linear-gradient(180deg,#fff0f6,#fff);padding:48px 20px 32px;text-align:center}
-.badge{background:#d63384;color:#fff;padding:8px 16px;border-radius:20px;font-size:13px;display:inline-block}
-.hero h1{font-size:38px;line-height:1.15;margin:18px 0 10px;color:#1a1a1a}
-.hero h1 span{color:#d63384}
-.hero p{font-size:18px;line-height:1.6;max-width:640px;margin:0 auto 20px;color:#555}
-.btn{display:inline-block;background:#d63384;color:#fff;padding:16px 32px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px;margin:8px}
-.btn-green{background:#25D366}
-.small{font-size:13px;color:#888;margin-top:10px}
-.section{max-width:900px;margin:0 auto;padding:40px 20px}
-.section h2{font-size:28px;text-align:center;margin-bottom:8px}
-.section p.center{text-align:center;color:#555;line-height:1.6;margin-bottom:24px}
-.steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
-.card{background:#fff5f8;border-radius:16px;padding:20px;text-align:center}
-.card h3{margin:10px 0 8px}
-.card p{color:#555;line-height:1.5;font-size:15px}
-.packs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
-.pack{border:1px solid #eee;border-radius:16px;padding:20px}
-.pack h3{color:#d63384;margin-bottom:8px}
-.pack p{color:#555;line-height:1.5;font-size:15px}
-.bonus{background:#1a1a1a;color:#fff;border-radius:20px;padding:30px}
-.bonus h2{color:#fff}
-.bonus ul{list-style:none;margin-top:16px;line-height:2}
-.price-box{background:#fff0f6;border:2px dashed #d63384;border-radius:20px;padding:28px;text-align:center}
-.price{font-size:36px;font-weight:bold}
-.old{text-decoration:line-through;color:#999}
-.faq details{background:#fafafa;border-radius:12px;padding:16px;margin-bottom:10px}
-.footer{text-align:center;padding:20px;color:#999;font-size:13px}
-@media(max-width:640px){.steps,.packs{grid-template-columns:1fr}.hero h1{font-size:30px}}
+body{font-family:'Inter',Arial,sans-serif;color:#1e1e1e;background:#fff;line-height:1.6}
+h1,h2,h3{font-family:'Playfair Display',serif}
+.hero{background:linear-gradient(180deg,#fff2f7 0%,#fff 100%);padding:56px 20px 36px;text-align:center}
+.badge{background:#111;color:#fff;padding:8px 18px;border-radius:100px;font-size:12px;letter-spacing:1px;font-weight:700}
+.hero h1{font-size:44px;line-height:1.1;margin:22px auto 14px;max-width:720px}
+.hero h1 em{color:#c2185b;font-style:normal}
+.hero p.sub{font-size:18px;color:#555;max-width:640px;margin:0 auto 22px}
+.btn{display:inline-block;background:#c2185b;color:#fff;padding:17px 34px;border-radius:100px;text-decoration:none;font-weight:800;font-size:17px;box-shadow:0 10px 24px rgba(194,24,91,.25)}
+.btn-ghost{display:inline-block;border:1px solid #ddd;padding:14px 26px;border-radius:100px;text-decoration:none;color:#111;font-weight:700;margin-left:10px}
+.trust{margin-top:16px;font-size:13px;color:#888}
+.wrap{max-width:960px;margin:0 auto;padding:44px 20px}
+.wrap h2{font-size:32px;text-align:center;margin-bottom:10px}
+.wrap p.center{text-align:center;color:#555;max-width:680px;margin:0 auto 28px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.card{background:#fff;border:1px solid #f0dbe4;border-radius:18px;padding:24px}
+.card span.num{background:#c2185b;color:#fff;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:50%;font-weight:800}
+.card h3{margin:14px 0 8px;font-size:20px}
+.card p{color:#555;font-size:15px}
+.packs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.pack{border-radius:18px;overflow:hidden;border:1px solid #eee}
+.pack-img{height:170px;background:linear-gradient(135deg,#f8bbd0,#f48fb1);display:flex;align-items:center;justify-content:center;font-size:52px}
+.pack-body{padding:18px}
+.pack-body h3{font-size:19px;margin-bottom:6px}
+.pack-body p{color:#555;font-size:14px}
+.dark{background:#111;color:#fff;border-radius:24px;padding:34px}
+.dark h2{color:#fff;text-align:left}
+.dark ul{list-style:none;margin-top:18px}
+.dark li{padding:10px 0;border-bottom:1px solid #2a2a2a}
+.price-box{background:#fff7fa;border:2px solid #c2185b;border-radius:24px;padding:32px;text-align:center}
+.price-box .total{color:#999;text-decoration:line-through}
+.price{font-size:48px;font-weight:800;color:#111;line-height:1}
+.save{background:#c2185b;color:#fff;display:inline-block;padding:6px 14px;border-radius:100px;font-size:13px;font-weight:700;margin:12px 0}
+.checks{text-align:left;max-width:420px;margin:18px auto;line-height:2}
+.faq details{background:#fafafa;border-radius:14px;padding:16px;margin-bottom:10px}
+.footer{text-align:center;padding:26px;color:#999;font-size:13px}
+@media(max-width:680px){.hero h1{font-size:32px}.grid3,.packs{grid-template-columns:1fr}.btn-ghost{margin-left:0;margin-top:10px}}
 </style>
 </head>
 <body>
 <div class="hero">
-<span class="badge">✨ OFERTA DE LANZAMIENTO - SOLO HOY</span>
-<h1>1000 Plantillas para llenar la agenda de tu salón <span>en 5 minutos</span></h1>
-<p>Edita y publica desde tu celular. Sin diseñador, sin esperar, sin pagar mensualidad. Textos ya escritos, solo cambias tu foto y tus datos.</p>
-<a class="btn" href="https://wa.me/573008022997?text=Hola%20quiero%20el%20Kit%20de%201000%20Plantillas%20LISTORE">¡Sí! Quiero el Kit por $35.000</a><br>
-<a class="btn btn-green" href="https://wa.me/573008022997?text=Hola%20quiero%20info%20del%20Kit">Preguntar por WhatsApp</a>
-<p class="small">Pago seguro con Wompi • Nequi • Tarjeta • Entrega inmediata por WhatsApp</p>
+<span class="badge">OFERTA DE LANZAMIENTO • ACCESO DE POR VIDA</span>
+<h1>1000 Plantillas para que tu salón <em>se vea profesional y venda todos los días</em></h1>
+<p class="sub">Edita y publica desde tu celular en 5 minutos. Textos ya escritos. Sin diseñador. Sin mensualidad.</p>
+<a class="btn" href="https://wa.me/573008022997?text=Hola%20quiero%20el%20Kit%20LISTORE%20de%201000%20plantillas">Quiero el Kit por $35.000</a>
+<a class="btn-ghost" href="#packs">Ver las plantillas ↓</a>
+<p class="trust">Pago seguro con Wompi • Nequi • Tarjeta • Entrega inmediata por WhatsApp • Garantía 7 días</p>
 </div>
 
-<div class="section">
+<div class="wrap">
 <h2>Publica en 3 simples pasos</h2>
-<p class="center">No tienes que pasar horas pensando qué publicar. Ya tienes todo a la mano.</p>
-<div class="steps">
-<div class="card"><div style="font-size:32px">✦</div><h3>1. Elige tu plantilla</h3><p>Busca tu especialidad y elige una plantilla profesional diseñada para atraer clientas.</p></div>
-<div class="card"><div style="font-size:32px">✦</div><h3>2. Personaliza en Canva</h3><p>Cambia foto, colores y precios en segundos. El texto de venta ya viene escrito.</p></div>
-<div class="card"><div style="font-size:32px">★</div><h3>3. Publica y agenda</h3><p>Publica en Instagram, Facebook o WhatsApp y deja que tu contenido trabaje por ti.</p></div>
+<p class="center">No tienes que pasar horas pensando qué publicar. Ya tienes contenido, textos y diseño listo.</p>
+<div class="grid3">
+<div class="card"><span class="num">1</span><h3>Elige tu plantilla</h3><p>Busca tu especialidad y elige una plantilla profesional diseñada para atraer clientas.</p></div>
+<div class="card"><span class="num">2</span><h3>Personaliza en Canva</h3><p>Cambia foto, colores y precios en segundos. El texto de venta ya viene escrito.</p></div>
+<div class="card"><span class="num">3</span><h3>Publica y agenda</h3><p>Publica en Instagram, Facebook o WhatsApp y deja que tu contenido trabaje por ti.</p></div>
 </div>
 </div>
 
-<div class="section">
+<div class="wrap" id="packs">
 <h2>6 packs para tu tipo de negocio</h2>
-<p class="center">Mira cómo se verá tu Instagram con tus fotos y tu información.</p>
+<p class="center">Un perfil que publica contenido novedoso es más viral y atrae más reservas.</p>
 <div class="packs">
-<div class="pack"><h3>Pack 01 - Peluquería</h3><p>Cortes, color y tratamientos con un estilo que se nota y atrae.</p></div>
-<div class="pack"><h3>Pack 02 - Uñas</h3><p>Diseños y textos para lucir tus trabajos y mantener tu agenda llena.</p></div>
-<div class="pack"><h3>Pack 03 - Lashes y Cejas</h3><p>Para destacar tu técnica, tus resultados y tus promociones.</p></div>
-<div class="pack"><h3>Pack 04 - Spa y Estética</h3><p>Contenido para mostrar tus tratamientos y dar ganas de reservar.</p></div>
-<div class="pack"><h3>Pack 05 - Maquillaje</h3><p>Ideas y textos para mostrar tu arte y atraer clientas para cada ocasión.</p></div>
-<div class="pack"><h3>Pack 06 - Depilación</h3><p>Contenido que genera confianza y explica tus servicios sin complicaciones.</p></div>
+<div class="pack"><div class="pack-img">💇‍♀️</div><div class="pack-body"><h3>Peluquería</h3><p>Cortes, color y tratamientos presentados con un estilo que se nota y atrae.</p></div></div>
+<div class="pack"><div class="pack-img">💅</div><div class="pack-body"><h3>Uñas</h3><p>Diseños y textos para lucir tus trabajos y mantener tu agenda llena.</p></div></div>
+<div class="pack"><div class="pack-img">👁️</div><div class="pack-body"><h3>Lashes y Cejas</h3><p>Para destacar tu técnica, tus resultados y tus promociones.</p></div></div>
+<div class="pack"><div class="pack-img">🧖‍♀️</div><div class="pack-body"><h3>Spa y Estética</h3><p>Contenido para mostrar tus tratamientos y dar ganas de reservar.</p></div></div>
+<div class="pack"><div class="pack-img">💄</div><div class="pack-body"><h3>Maquillaje</h3><p>Ideas y textos para mostrar tu arte y atraer clientas para cada ocasión.</p></div></div>
+<div class="pack"><div class="pack-img">✨</div><div class="pack-body"><h3>Depilación</h3><p>Contenido que genera confianza y explica tus servicios sin complicaciones.</p></div></div>
 </div>
 </div>
 
-<div class="section">
-<div class="bonus">
+<div class="wrap">
+<div class="dark">
 <h2>Recibe 6 regalos para vender más</h2>
+<p style="color:#bbb">Además de las 1000 plantillas, te llevas todo esto para organizar tu contenido y cerrar más citas.</p>
 <ul>
-<li>🎁 Calendario de fechas especiales y estrategia de ventas</li>
-<li>🎁 Pack de catálogos premium de tus servicios</li>
-<li>🎁 120 guiones para cerrar citas por WhatsApp</li>
-<li>🎁 Guía: 30 ideas de salones premium</li>
-<li>🎁 Pack de tarjetas de fidelidad y regalo</li>
-<li>🎁 5 mini sitios web editables</li>
+<li>🎁 <b>Calendario de fechas especiales</b> — Sabrás qué publicar cada día</li>
+<li>🎁 <b>Catálogos premium</b> — Presenta servicios y precios con diseño elegante</li>
+<li>🎁 <b>120 guiones de venta</b> — Para responder y cerrar citas por WhatsApp</li>
+<li>🎁 <b>Guía 30 ideas premium</b> — Para mejorar la experiencia de tus clientas</li>
+<li>🎁 <b>Tarjetas de fidelidad y regalo</b> — Para que vuelvan y te recomienden</li>
+<li>🎁 <b>5 mini sitios web</b> — Con tus servicios y botón de WhatsApp</li>
 </ul>
 </div>
 </div>
 
-<div class="section">
-<h2>¿Para quién es y para quién NO es?</h2>
+<div class="wrap">
+<h2>¿Para quién es?</h2>
 <p class="center"><b>ES para ti si:</b> eres dueña de salón, spa, manicurista, lashista o maquilladora y quieres un perfil profesional sin pagar agencia.<br><br><b>NO es para ti si:</b> estás conforme con tener la agenda vacía y no usas Instagram ni WhatsApp para crecer.</p>
 </div>
 
-<div class="section">
+<div class="wrap">
 <div class="price-box">
-<h2>Oferta Relámpago</h2>
-<p>Lo que un diseñador cobra entre $600.000 y $1.000.000 lo tienes hoy por menos de $35.000</p>
-<p class="old">Valor total: $154.000 COP</p>
+<span class="badge">OFERTA RELÁMPAGO • SOLO HOY</span>
+<h2 style="margin-top:14px">Pack Completo LISTORE</h2>
+<p class="total">Valor total: $250.000 COP</p>
 <p class="price">$35.000 COP</p>
-<p>🔥 Solo quedan 11 de 100 cupos a este precio • Ahorras 78%</p>
-<p style="margin:12px 0">✓ 1000 plantillas editables en Canva<br>✓ Textos listos • 6 categorías • Acceso de por vida</p>
-<a class="btn" href="https://wa.me/573008022997?text=Hola%20quiero%20el%20Kit%20de%201000%20Plantillas%20LISTORE">¡Sí! Quiero esta oferta</a>
-<p class="small">🛡️ Garantía de 7 días • Pago 100% seguro con Wompi • Acceso inmediato</p>
+<span class="save">Ahorras 86% — Te ahorras $215.000</span>
+<div class="checks">
+✓ 1000 plantillas editables en Canva<br>
+✓ Textos listos para cada publicación<br>
+✓ 6 categorías de servicios de belleza<br>
+✓ Cámbialas con tus fotos, colores y datos<br>
+✓ Acceso de por vida, sin mensualidades
+</div>
+<a class="btn" href="https://wa.me/573008022997?text=Hola%20quiero%20el%20Kit%20LISTORE%20de%201000%20plantillas">¡Sí! Quiero esta oferta</a>
+<p class="trust">🛡️ Garantía incondicional de 7 días • 🔒 Pago 100% seguro • ⚡ Acceso inmediato</p>
 </div>
 </div>
 
-<div class="section faq">
+<div class="wrap faq">
 <h2>Resolvemos tus dudas</h2>
 <details><summary><b>¿Necesito saber diseñar?</b></summary><p>No. Solo abres Canva, cambias foto y datos. En 5 minutos está lista.</p></details>
 <details><summary><b>¿Necesito Canva Pro?</b></summary><p>No. Todo está con elementos gratuitos de Canva.</p></details>
-<details><summary><b>¿Cómo recibo las plantillas?</b></summary><p>Al confirmar tu pago, te llega el link por WhatsApp y por correo al instante.</p></details>
+<details><summary><b>¿Cómo recibo las plantillas?</b></summary><p>Al confirmar tu pago, te llega el link por WhatsApp al instante.</p></details>
 <details><summary><b>¿Puedo usarlas desde el celular?</b></summary><p>Sí, totalmente. Con la app gratis de Canva.</p></details>
 <details><summary><b>¿El pago es mensual?</b></summary><p>No. Pago único de $35.000. Sin mensualidades.</p></details>
 </div>
 
-<div class="footer">© 2026 LISTORE - Medellín, Colombia • @listore_belleza</div>
+<div class="footer">© 2026 LISTORE • Medellín, Colombia • @listore_belleza</div>
 </body>
 </html>
