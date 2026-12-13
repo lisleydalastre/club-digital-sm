@@ -59,7 +59,7 @@ export default async function handler(req, res) {
     // --- CORRECCIÓN TABLA: usa fecha_pago, NO fecha_compra ---
     const { error: dbError } = await supabase
       .from("clientes")
-      .upsert({
+      .insert({
         email: email,
         telefono: telefono,
         nombre_salon: nombre_salon,
